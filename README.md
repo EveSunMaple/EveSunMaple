@@ -46,7 +46,7 @@ A gentle echo of each passing day.
 <br/>
 
 <p align="center">
-<a href="https://renly.cn"><img src="./images/read-my-essay.svg" alt="Read My Essay" width="228" height="56"></a>&emsp;&emsp;&emsp;<a href="https://ifdian.net/a/sunmaple"><img src="./images/buy-me-a-coffee.svg" alt="Buy Me a Coffee" width="228" height="56"></a>
+<a href="https://renly.cn"><picture><source media="(max-width: 600px)" srcset="./images/read-my-essay-mobile.svg"><img src="./images/read-my-essay.svg" alt="Read My Essay"></picture></a>&emsp;&ensp;<a href="https://ifdian.net/a/sunmaple"><picture><source media="(max-width: 600px)" srcset="./images/buy-me-a-coffee-mobile.svg"><img src="./images/buy-me-a-coffee.svg" alt="Buy Me a Coffee"></picture></a>
 </p>
 
 ![](https://hit.yhype.me/github/profile?account_id=121652165)
